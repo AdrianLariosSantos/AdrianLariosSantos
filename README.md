@@ -48,7 +48,6 @@ Actualmente participo en el desarrollo de sistemas institucionales, APIs, plataf
 * GitHub Actions
 * CI/CD
 * Arquitectura de software
-* Servicios en la nube
 * Observabilidad y monitoreo
 
 ## 🚀 Proyectos destacados

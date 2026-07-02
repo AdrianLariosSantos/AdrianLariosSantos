@@ -56,7 +56,7 @@ Actualmente participo en el desarrollo de sistemas institucionales, APIs, plataf
 
 Aplicación full stack para registrar, visualizar y atender alertas comerciales mediante WebSockets.
 
-**Tecnologías:** Laravel, Vue.js, PostgreSQL, Docker, Nginx y WebSockets.
+**Tecnologías:** Laravel, Vue.js, SQL Server, Docker, Nginx y WebSockets.
 
 [Ver repositorio](ENLACE_DEL_REPOSITORIO) · [Ver demostración](ENLACE_DE_LA_DEMO)
 
